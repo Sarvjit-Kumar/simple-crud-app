@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>You can edit your data </h1>
+    <form action="/api/products/<%=product.id%>?_method=PUT" method="post" autocomplete="off">
+        <h2>Name: <label for="name">
+        <input type="text" name="product[name]" required value="<%=product.name%>"></label></h2><br>
+      <h2> Quantity:- <input type="number" required name="product[quantity]" value="<%=product.quantity%>"></h2><br>
+     <h2> Price:- <input type="number" required name="product[price]" value="<%=product.price%>"></h2><br>
+        <button>Update</button>
+    </form>
+</body>
+</html>

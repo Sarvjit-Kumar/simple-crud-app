@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: .5rem;
+    display: flex;
+    
+}
+
+.cards {
+    height: 18rem;
+    width: 12rem;
+    margin-right: .5rem;
+    background-color: aqua;
+    border-radius: .5rem;
+    padding: .5rem;
+    -webkit-border-radius: .5rem;
+    -moz-border-radius: .5rem;
+    -ms-border-radius: .5rem;
+    -o-border-radius: .5rem;
+}
